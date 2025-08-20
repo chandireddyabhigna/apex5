@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MiniShop - Capstone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>NovaWear</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="products">
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_B64XbVyBrrzOwQbJ6bX602-BAlHAr-VnGg&s" alt="product 1" loading="lazy">
+        <h2>Product 1</h2>
+        <p>299.00</p>
+        <button onclick="addToCart('Product 1')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://veirdo.in/cdn/shop/files/5_1_45b82bbc-f648-4ca5-a2cd-97f50e53be93.jpg?v=1732275230" alt="Product 2" loading="lazy">
+        <h2>Product 2</h2>
+        <p>399.00</p>
+        <button onclick="addToCart('Product 2')">Add to Cart</button>
+      </div>
+      <!-- Add more product cards as needed -->
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 NovaWear. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
